@@ -1,7 +1,15 @@
 {
-  "updated_at": "2026-11-30T01:31:50Z",
-  "live_count": 0,
-  "live": [],
+  "updated_at": "2026-11-30T10:57:03Z",
+  "live_count": 1,
+  "live": [
+    {
+      "id": "mbc_tv_mocambique",
+      "name": "MBC TV Moçambique",
+      "video_id": "Hdq_kusxzUs",
+      "title": "MBC INFORMAÇÃO 2ª EDIÇÃO | SEGUNDA-FEIRA (30/11) | MBC TV",
+      "thumbnail": "https://i.ytimg.com/vi/Hdq_kusxzUs/hqdefault.jpg"
+    }
+  ],
   "channels_status": [
     {
       "id": "tv_sucesso_mocambique",
@@ -66,7 +74,7 @@
     {
       "id": "mbc_tv_mocambique",
       "name": "MBC TV Moçambique",
-      "is_live": false,
+      "is_live": true,
       "error": false
     },
     {
