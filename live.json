@@ -1,15 +1,7 @@
 {
-  "updated_at": "2026-12-17T09:25:05Z",
-  "live_count": 1,
-  "live": [
-    {
-      "id": "mbc_tv_mocambique",
-      "name": "MBC TV Moçambique",
-      "video_id": "GZHBQvoa8To",
-      "title": "MANCHETES DO DIA | QUINTA-FEIRA (17/12/2026) | MBC TV",
-      "thumbnail": "https://i.ytimg.com/vi/GZHBQvoa8To/hqdefault.jpg"
-    }
-  ],
+  "updated_at": "2026-12-17T15:56:58Z",
+  "live_count": 0,
+  "live": [],
   "channels_status": [
     {
       "id": "tv_sucesso_mocambique",
@@ -74,7 +66,7 @@
     {
       "id": "mbc_tv_mocambique",
       "name": "MBC TV Moçambique",
-      "is_live": true,
+      "is_live": false,
       "error": false
     },
     {
