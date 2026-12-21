@@ -1,15 +1,7 @@
 {
-  "updated_at": "2026-12-21T07:37:30Z",
-  "live_count": 1,
-  "live": [
-    {
-      "id": "mbc_tv_mocambique",
-      "name": "MBC TV Moçambique",
-      "video_id": "A65-AFPMHAY",
-      "title": "OPINIÃO DO DIA | SEGUNDA-FEIRA (21/12/2026) | MBC TV",
-      "thumbnail": "https://i.ytimg.com/vi/A65-AFPMHAY/hqdefault.jpg"
-    }
-  ],
+  "updated_at": "2026-12-21T17:29:58Z",
+  "live_count": 0,
+  "live": [],
   "channels_status": [
     {
       "id": "tv_sucesso_mocambique",
@@ -74,7 +66,7 @@
     {
       "id": "mbc_tv_mocambique",
       "name": "MBC TV Moçambique",
-      "is_live": true,
+      "is_live": false,
       "error": false
     },
     {
