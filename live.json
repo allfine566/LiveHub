@@ -1,7 +1,15 @@
 {
-  "updated_at": "2026-12-25T00:32:37Z",
-  "live_count": 0,
-  "live": [],
+  "updated_at": "2026-12-25T07:19:44Z",
+  "live_count": 1,
+  "live": [
+    {
+      "id": "mbc_tv_mocambique",
+      "name": "MBC TV Moçambique",
+      "video_id": "uVP1L7_ZIfU",
+      "title": "MBC INFORMAÇÃO 1ª EDIÇÃO | SEXTA-FEIRA (25/12/2026) | MBC TV",
+      "thumbnail": "https://i.ytimg.com/vi/uVP1L7_ZIfU/hqdefault.jpg"
+    }
+  ],
   "channels_status": [
     {
       "id": "tv_sucesso_mocambique",
@@ -66,7 +74,7 @@
     {
       "id": "mbc_tv_mocambique",
       "name": "MBC TV Moçambique",
-      "is_live": false,
+      "is_live": true,
       "error": false
     },
     {
