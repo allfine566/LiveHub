@@ -1,7 +1,15 @@
 {
-  "updated_at": "2026-12-29T02:02:39Z",
-  "live_count": 0,
-  "live": [],
+  "updated_at": "2026-12-29T09:50:37Z",
+  "live_count": 1,
+  "live": [
+    {
+      "id": "mbc_tv_mocambique",
+      "name": "MBC TV Moçambique",
+      "video_id": "Q_KklHmq0Uw",
+      "title": "MANCHETES DO DIA | TERÇA-FEIRA (29/12/2026) | MBC TV",
+      "thumbnail": "https://i.ytimg.com/vi/Q_KklHmq0Uw/hqdefault.jpg"
+    }
+  ],
   "channels_status": [
     {
       "id": "tv_sucesso_mocambique",
@@ -66,7 +74,7 @@
     {
       "id": "mbc_tv_mocambique",
       "name": "MBC TV Moçambique",
-      "is_live": false,
+      "is_live": true,
       "error": false
     },
     {
